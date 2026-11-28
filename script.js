@@ -148,7 +148,7 @@ const PRODUCTS = [
     price: 420,
     badge: null,
     subtitle: "Brushed Brass & Opal Glass",
-    image: "images/product-pendant-lamp.svg",
+    image: "images/product-pendant-lamp.jpg",
     materials: "Unlacquered Brass, Mouth-Blown Opal Glass",
     dimensions: "Ø 36 × H 28 cm (2m cord)",
     description:
@@ -165,7 +165,7 @@ const PRODUCTS = [
     price: 1890,
     badge: "Limited Run",
     subtitle: "Fluted Solid Oak & Brass",
-    image: "images/product-credenza.svg",
+    image: "images/product-credenza.jpg",
     materials: "Quarter-Sawn White Oak, Solid Brass Hardware",
     dimensions: "W 180 × D 45 × H 76 cm",
     description:
@@ -257,7 +257,7 @@ const toastEl = document.getElementById("toast");
 let toastTimer = null;
 
 function formatPrice(amount) {
-  return "$" + amount.toLocaleString("en-US");
+  return "₹" + amount.toLocaleString("en-IN");
 }
 
 function showToast(message) {
