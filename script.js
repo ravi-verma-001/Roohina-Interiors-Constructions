@@ -5,9 +5,9 @@
 const PRODUCTS = [
   {
     id: 7,
-    name: "Royal Teak 5-Seater Sofa Set",
+    name: "Teakwood Sofa Sets",
     category: "seating",
-    price: 1450,
+    price: 14500,
     badge: "Featured",
     subtitle: "Dark Rosewood Frame & Tufted Grey Fabric",
     image: "images/product-sofa-set.jpg",
@@ -22,9 +22,10 @@ const PRODUCTS = [
   },
   {
     id: 8,
-    name: "Illuminated CNC Pooja Mandir",
+    name: "Long Modular Pooja Mandir",
     category: "storage",
-    price: 780,
+    price: 10000,
+    priceRange: "₹10,000 – ₹15,000",
     badge: "Handcrafted",
     subtitle: "Backlit White Finish with Storage",
     image: "images/product-pooja-mandir.jpg",
@@ -39,9 +40,10 @@ const PRODUCTS = [
   },
   {
     id: 9,
-    name: "Noor Upholstered Box Bed",
+    name: "Solid Wood Box Bed",
     category: "bedroom",
-    price: 1620,
+    price: 15000,
+    priceRange: "₹15,000 – ₹20,000",
     badge: "New Arrival",
     subtitle: "Hydraulic Storage & Geometric Headboard",
     image: "images/product-storage-bed.jpg",
@@ -338,7 +340,7 @@ function renderProducts() {
       </div>
       <div class="product-meta-top">
         <h3 class="product-title" data-quick-view="${product.id}">${product.name}</h3>
-        <span class="product-price">${formatPrice(product.price)}</span>
+        <span class="product-price">${product.priceRange || formatPrice(product.price)}</span>
       </div>
       <p class="product-subtitle">${product.subtitle}</p>
       <div class="product-swatches">${swatchesHtml}</div>
@@ -364,7 +366,7 @@ function openProductModal(productId) {
   modalImg.alt = product.name;
   modalCategory.textContent = product.category;
   modalTitle.textContent = product.name;
-  modalPrice.textContent = formatPrice(product.price);
+  modalPrice.textContent = product.priceRange || formatPrice(product.price);
   modalDesc.textContent = product.description;
   modalMaterials.textContent = product.materials;
   modalDimensions.textContent = product.dimensions;
