@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" width="800" height="860">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F2EC"/>
+      <stop offset="100%" stop-color="#EAE5DC"/>
+    </linearGradient>
+    <linearGradient id="walnutTop" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#6B4C3B"/>
+      <stop offset="50%" stop-color="#5A3E2F"/>
+      <stop offset="100%" stop-color="#4A3225"/>
+    </linearGradient>
+    <linearGradient id="walnutLeg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#473023"/>
+      <stop offset="55%" stop-color="#634535"/>
+      <stop offset="100%" stop-color="#3A261B"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(28,25,23,0.16)"/>
+      <stop offset="100%" stop-color="rgba(28,25,23,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="860" fill="url(#bg)"/>
+  <ellipse cx="400" cy="635" rx="280" ry="38" fill="url(#floorShadow)"/>
+  <!-- Back Legs -->
+  <path d="M225 405 L235 610 L255 610 L250 405 Z" fill="#3D281D"/>
+  <path d="M575 405 L565 610 L545 610 L550 405 Z" fill="#3D281D"/>
+  <!-- Apron -->
+  <rect x="200" y="388" width="400" height="22" rx="3" fill="#442E22"/>
+  <!-- Front Tapered Cylindrical Legs -->
+  <path d="M180 398 L194 632 C194 636 218 636 218 632 L226 398 Z" fill="url(#walnutLeg)"/>
+  <path d="M620 398 L606 632 C606 636 582 636 582 632 L574 398 Z" fill="url(#walnutLeg)"/>
+  <!-- Table Top Perspective -->
+  <polygon points="125,374 675,374 625,326 175,326" fill="#765543"/>
+  <!-- Table Top Chamfered Edge -->
+  <rect x="125" y="374" width="550" height="24" rx="4" fill="url(#walnutTop)"/>
+  <line x1="130" y1="375" x2="670" y2="375" stroke="#8C6A56" stroke-width="1.5" opacity="0.6"/>
+  <!-- Minimalist ceramic vessel on table -->
+  <ellipse cx="475" cy="348" rx="28" ry="6" fill="rgba(28,25,23,0.12)"/>
+  <path d="M456 346 C452 315 462 296 475 296 C488 296 498 315 494 346 Z" fill="#E9E4DA" stroke="#D5CEC0" stroke-width="1"/>
+  <ellipse cx="475" cy="296" rx="11" ry="3.5" fill="#D5CEC0"/>
+</svg>

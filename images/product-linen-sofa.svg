@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" width="800" height="860">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F2EC"/>
+      <stop offset="100%" stop-color="#EAE5DC"/>
+    </linearGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5DDD0"/>
+      <stop offset="100%" stop-color="#CFC5B4"/>
+    </linearGradient>
+    <linearGradient id="linenSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DDD4C5"/>
+      <stop offset="100%" stop-color="#C4B9A6"/>
+    </linearGradient>
+    <linearGradient id="oakPlinth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B89B78"/>
+      <stop offset="50%" stop-color="#C9AE8B"/>
+      <stop offset="100%" stop-color="#A68967"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(28,25,23,0.16)"/>
+      <stop offset="100%" stop-color="rgba(28,25,23,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="860" fill="url(#bg)"/>
+  <ellipse cx="400" cy="625" rx="310" ry="36" fill="url(#floorShadow)"/>
+  <!-- Recessed Oak Plinth -->
+  <rect x="135" y="576" width="530" height="28" rx="3" fill="url(#oakPlinth)"/>
+  <rect x="165" y="604" width="22" height="14" rx="2" fill="#8C7152"/>
+  <rect x="613" y="604" width="22" height="14" rx="2" fill="#8C7152"/>
+  <!-- Back Frame -->
+  <rect x="115" y="340" width="570" height="190" rx="18" fill="#C9BFAE"/>
+  <!-- Three Back Cushions -->
+  <rect x="155" y="352" width="160" height="130" rx="14" fill="url(#linen)" stroke="#BFB5A4" stroke-width="1"/>
+  <rect x="320" y="352" width="160" height="130" rx="14" fill="url(#linen)" stroke="#BFB5A4" stroke-width="1"/>
+  <rect x="485" y="352" width="160" height="130" rx="14" fill="url(#linen)" stroke="#BFB5A4" stroke-width="1"/>
+  <!-- Base Deck -->
+  <rect x="110" y="528" width="580" height="50" rx="8" fill="#D4CBB9"/>
+  <!-- Three Seat Cushions -->
+  <rect x="152" y="472" width="164" height="68" rx="12" fill="url(#linen)" stroke="#BEB4A2" stroke-width="1"/>
+  <rect x="318" y="472" width="164" height="68" rx="12" fill="url(#linen)" stroke="#BEB4A2" stroke-width="1"/>
+  <rect x="484" y="472" width="164" height="68" rx="12" fill="url(#linen)" stroke="#BEB4A2" stroke-width="1"/>
+  <!-- Armrests -->
+  <rect x="104" y="410" width="52" height="168" rx="16" fill="url(#linenSide)" stroke="#BEB4A2" stroke-width="1"/>
+  <rect x="644" y="410" width="52" height="168" rx="16" fill="url(#linenSide)" stroke="#BEB4A2" stroke-width="1"/>
+</svg>

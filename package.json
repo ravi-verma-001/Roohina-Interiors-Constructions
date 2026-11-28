@@ -1,0 +1,9 @@
+{
+  "name": "roohina-interiors-constructions",
+  "version": "1.0.0",
+  "description": "Roohina Interiors & Constructions — Architectural Furniture Landing Page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

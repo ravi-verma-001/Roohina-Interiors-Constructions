@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" width="800" height="860">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F2EC"/>
+      <stop offset="100%" stop-color="#EAE5DC"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A68242"/>
+      <stop offset="45%" stop-color="#DFC180"/>
+      <stop offset="100%" stop-color="#9A7638"/>
+    </linearGradient>
+    <radialGradient id="opal" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F5EFE4"/>
+      <stop offset="100%" stop-color="#DFD7C8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="rgba(255,244,214,0.65)"/>
+      <stop offset="100%" stop-color="rgba(255,244,214,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="860" fill="url(#bg)"/>
+  <!-- Ambient Glow -->
+  <circle cx="400" cy="480" r="270" fill="url(#glow)"/>
+  <!-- Ceiling Canopy & Cord -->
+  <rect x="364" y="0" width="72" height="16" rx="4" fill="url(#brass)"/>
+  <line x1="400" y1="16" x2="400" y2="275" stroke="#3B3530" stroke-width="3"/>
+  <!-- Brass Stem & Collar -->
+  <rect x="392" y="265" width="16" height="44" rx="3" fill="url(#brass)"/>
+  <!-- Sculptural Brass Dome -->
+  <path d="M235 425 C235 335 305 298 400 298 C495 298 565 335 565 425 Z" fill="url(#brass)"/>
+  <ellipse cx="400" cy="425" rx="165" ry="18" fill="#8C6A2E"/>
+  <!-- Frosted Opal Glass Diffuser -->
+  <path d="M285 425 C285 510 330 562 400 562 C470 562 515 510 515 425 Z" fill="url(#opal)"/>
+</svg>
