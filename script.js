@@ -637,11 +637,25 @@ cartItemsEl.addEventListener("click", (e) => {
 });
 
 checkoutBtn.addEventListener("click", () => {
-  showToast("Order inquiry received — our concierge will contact you shortly.");
-  cart = [];
-  saveCart();
-  renderCart();
-  closeCartDrawer();
+  if (cart.length === 0) return;
+
+  const lines = cart.map(
+    (item, idx) =>
+      `${idx + 1}. ${item.name} (${item.finish}) x ${item.qty} - ${formatPrice(item.price * item.qty)}`
+  );
+  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  const message =
+    `Hello Roohina Interiors & Constructions, I would like to order:\n\n` +
+    lines.join("\n") +
+    `\n\nSubtotal: ${formatPrice(subtotal)}`;
+
+  const whatsappUrl = `https://wa.me/917080151836?text=${encodeURIComponent(message)}`;
+  const win = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+  if (!win) {
+    window.location.href = whatsappUrl;
+  }
+
+  showToast("Redirecting to WhatsApp with your order details...");
 });
 
 // Mobile menu
